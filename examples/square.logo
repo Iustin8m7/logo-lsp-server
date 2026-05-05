@@ -1,0 +1,10 @@
+to square :size
+  repeat 4 [
+    forward :size
+    right 90
+  ]
+end
+
+make "angle 90
+square 100
+right :angle
